@@ -12,5 +12,5 @@ spec:
   template: 
     spec:
       containers:
-      - image: quay.io/redhat-tssc/task-runner:1.9
+      - image: quay.io/rhtap_qe/e2e-tests-go-grjmujxx:b312405905d62f63cf857e96aeb001ed635659a3
         name: container-image  
